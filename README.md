@@ -1,2 +1,1 @@
-# manchester-decoder
-University assignment 8
+University assignment 8 for Computer Science — Computers + Networks.

@@ -1,0 +1,12 @@
+{
+  "name": "manchester-decoder",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc"
+  },
+  "devDependencies": {
+    "@types/node": "24.13.1",
+    "typescript": "5.9.3"
+  }
+}
